@@ -24,6 +24,11 @@ here is the code and know-how around them.
 
 ## Featured projects
 
+- **[homelab-infrastructure](https://github.com/Paul-N-N/homelab-infrastructure)** —
+  the lab, documented: Komodo-managed stacks across a home server and
+  three VPS nodes, Renovate→Gitea→Komodo GitOps, Tailscale mesh, and a
+  two-tunnel Cloudflare edge. Docs + sanitized templates only — real
+  configs stay in a private Gitea instance, by design.
 - **[portfolio-site](https://github.com/Paul-N-N/portfolio-site)** —
   this lab's public face: an Astro static site built by a self-hosted
   Gitea Actions runner, served by Caddy behind a Cloudflare Tunnel.
